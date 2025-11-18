@@ -21,7 +21,7 @@ class CheckTokenMiddleware(BaseHTTPMiddleware):
 
         try:
             # Decode JWT
-            payload = decode_token(token)
+            payload = decode_token(token) #fsfsdf
             usercode = payload.get("sub")
             if not usercode:
                 raise HTTPException(status_code=401, detail="Invalid token")
